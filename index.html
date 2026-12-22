@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/178447068?v=4" />
+  <link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/178447068?v=4" />
+  <title>Ormay Jimenez — Free Open-Source macOS & Cross-Platform Apps | Aplicaciones Gratuitas para macOS</title>
+  <meta name="description" content="Colección oficial de aplicaciones nativas 100 % gratuitas y de código abierto para macOS y multiplataforma: BreezeMac, NetScan Local, SpeedPulse, CleanUninstall, WorldTopMusic, IntelMac Revive, Pac-Man y Super Mario Mac." />
+  <meta name="keywords" content="macOS apps, free Mac utilities, open source macOS, SwiftUI, BreezeMac, NetScan Local, SpeedPulse, CleanUninstall, WorldTopMusic, IntelMac Revive, Pac-Man macOS, Super Mario Mac, Ormay Jimenez" />
+  <meta name="author" content="Ormay Jimenez" />
+  <link rel="canonical" href="https://ormayjcapote.github.io/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ormayjcapote.github.io/" />
+  <meta property="og:title" content="Ormay Jimenez — Free Open-Source macOS Apps" />
+  <meta property="og:description" content="8 aplicaciones gratuitas, ligeras y de código abierto para macOS y escritorio: utilidades del sistema, red, música y juegos retro nativos." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/ormayjcapote/BreezeMac/main/docs/og-preview.png" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ormay Jimenez — Free Open-Source macOS Apps" />
+  <meta name="twitter:description" content="8 free & open-source native macOS utilities, network tools, music charts, and retro games." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/ormayjcapote/BreezeMac/main/docs/og-preview.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Ormay Jimenez — Free Open-Source macOS Apps",
+    "url": "https://ormayjcapote.github.io/",
+    "author": {
+      "@type": "Person",
+      "name": "Ormay Jimenez",
+      "url": "https://github.com/ormayjcapote"
+    },
+    "description": "Unified portfolio of free, open-source native macOS and cross-platform applications created by Ormay Jimenez."
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio">
+        <div class="brand-icon">
+          <img src="https://avatars.githubusercontent.com/u/178447068?v=4" alt="Ormay Jimenez" />
+        </div>
+        <div class="brand-text">
+          <span>Ormay Apps</span>
+          <span class="brand-sub" data-i18n="brand_sub">macOS &amp; Open Source</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#aplicaciones" data-i18n="nav_apps">Aplicaciones</a>
+        <a href="#resumen" data-i18n="nav_matrix">Comparativa</a>
+        <a href="#instalar" data-i18n="nav_install">Instalación</a>
+        <a href="https://github.com/ormayjcapote" target="_blank" rel="noopener">GitHub</a>
+        <button id="theme-toggle" class="copy-btn icon-btn" type="button" onclick="toggleTheme()" title="Light / Dark" aria-label="Toggle theme">☀︎</button>
+        <button id="lang-toggle" class="copy-btn" type="button" onclick="toggleLang()" title="Español / English">EN</button>
+        <a class="pill-donate" href="#donar" data-i18n="nav_donate">♥ Donar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="badge" data-i18n="hero_badge">✨ 8 Apps · 100 % Gratuitas · Open Source (MIT) · ES / EN · Claro / Oscuro</div>
+      <h1 data-i18n="hero_title">Todas mis aplicaciones nativas para macOS en un solo lugar.</h1>
+      <p class="subtitle" data-i18n="hero_sub">
+        Utilidades rápidas del sistema, herramientas de red, rankings musicales en tiempo real y juegos retro nativos. Sin suscripciones, sin anuncios y con código abierto.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn-primary" href="#aplicaciones" data-i18n="btn_explore">
+          ⬇ Explorar y descargar apps
+        </a>
+        <a class="btn-secondary" href="https://github.com/ormayjcapote" target="_blank" rel="noopener" data-i18n="btn_github">
+          Ver perfil en GitHub
+        </a>
+        <a class="btn-secondary" href="#donar" data-i18n="btn_donate">
+          ♥ Apoyar con PayPal
+        </a>
+      </div>
+      <p class="meta-line" data-i18n="hero_meta">Swift / SwiftUI &amp; Python · Sin dependencias pesadas · Privacidad 100 % local · Español e Inglés</p>
+
+      <!-- macOS Dock Showcase -->
+      <div class="dock-wrap" aria-label="App Dock">
+        <div class="dock" id="hero-dock"></div>
+      </div>
+
+      <!-- Highlights Strip -->
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">8</div>
+          <div class="stat-label" data-i18n="stat_apps">Apps publicadas</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">100%</div>
+          <div class="stat-label" data-i18n="stat_free">Gratis y Open Source</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">ES / EN</div>
+          <div class="stat-label" data-i18n="stat_bilingual">Interfaz bilingüe</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">0</div>
+          <div class="stat-label" data-i18n="stat_tracking">Anuncios o telemetría</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications Catalog -->
+    <section id="aplicaciones">
+      <h2 class="section-title" data-i18n="apps_title">Catálogo unificado de aplicaciones</h2>
+      <p class="section-sub" data-i18n="apps_sub">
+        Filtra por categoría, explora las capturas reales o descarga el instalador oficial directamente desde GitHub Releases.
+      </p>
+
+      <div class="controls-bar">
+        <div class="filter-pills" id="filter-pills" role="tablist" aria-label="App Categories">
+          <button class="filter-pill active" type="button" data-cat="all" data-i18n="cat_all">Todas (8)</button>
+          <button class="filter-pill" type="button" data-cat="utilities" data-i18n="cat_utilities">Utilidades macOS (3)</button>
+          <button class="filter-pill" type="button" data-cat="network" data-i18n="cat_network">Red y Música (3)</button>
+          <button class="filter-pill" type="button" data-cat="games" data-i18n="cat_games">Juegos (2)</button>
+        </div>
+
+        <div class="search-wrap">
+          <input id="search-input" type="search" autocomplete="off" placeholder="Buscar app, función o tecnología..." data-i18n-placeholder="search_placeholder" aria-label="Search apps" />
+        </div>
+      </div>
+
+      <div class="apps-grid" id="apps-grid"></div>
+      <p id="empty-state" class="empty-state" hidden data-i18n="empty_state">No se encontraron aplicaciones con ese criterio.</p>
+    </section>
+
+    <!-- Quick Comparison Matrix -->
+    <section id="resumen">
+      <h2 class="section-title" data-i18n="matrix_title">Resumen rápido y descargas directas</h2>
+      <p class="section-sub" data-i18n="matrix_sub">
+        Acceso directo a la última versión estable, plataforma compatible y código fuente de cada proyecto.
+      </p>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="summary-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_app">Aplicación</th>
+                <th data-i18n="th_category">Categoría</th>
+                <th data-i18n="th_platform">Plataforma</th>
+                <th data-i18n="th_version">Versión</th>
+                <th data-i18n="th_links">Enlaces</th>
+              </tr>
+            </thead>
+            <tbody id="summary-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section id="filosofia">
+      <h2 class="section-title" data-i18n="phil_title">Diseñadas bajo una misma filosofía</h2>
+      <p class="section-sub" data-i18n="phil_sub">
+        Cada aplicación comparte los mismos principios de rendimiento nativo, claridad visual y respeto por el usuario.
+      </p>
+
+      <div class="features">
+        <div class="card">
+          <h3 data-i18n="phil_1_t">⚡ Nativas y ligeras</h3>
+          <p data-i18n="phil_1_d">Construidas con Swift, SwiftUI, AppKit, SpriteKit o Python sin dependencias externas pesadas. Arranque instantáneo y consumo mínimo.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="phil_2_t">🌗 Modo Claro y Oscuro</h3>
+          <p data-i18n="phil_2_d">Interfaces limpias inspiradas en macOS con soporte nativo para modo claro y oscuro, diseñadas para sentirse parte del sistema.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="phil_3_t">🌎 Bilingües (ES / EN)</h3>
+          <p data-i18n="phil_3_d">Pensadas desde el primer día en Español e Inglés para que cualquier persona pueda usarlas sin barreras de idioma.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="phil_4_t">🔒 100 % Locales y Libres</h3>
+          <p data-i18n="phil_4_d">Sin cuentas obligatorias, sin telemetría oculta y sin suscripciones. Todo el código es auditable en GitHub bajo licencia abierta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Steps -->
+    <section id="instalar">
+      <h2 class="section-title" data-i18n="install_title">Instalación en macOS en 3 pasos</h2>
+      <p class="section-sub" data-i18n="install_sub">Todas las apps de macOS se distribuyen en instaladores .dmg limpios y listos para usar.</p>
+      <div class="steps">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3 data-i18n="step_1_t">Descarga el archivo .dmg</h3>
+          <p data-i18n="step_1_d">Pulsa el botón de descarga de cualquier aplicación para obtener su versión más reciente desde GitHub Releases y arrastra la app a Applications.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3 data-i18n="step_2_t">Primer inicio en macOS</h3>
+          <p data-i18n="step_2_d">Al ser software independiente gratuito (sin firma pagada de Apple), la primera vez haz clic derecho → Abrir sobre la aplicación (o permítela en Ajustes → Privacidad y Seguridad).</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3 data-i18n="step_3_t">Disfruta sin límites</h3>
+          <p data-i18n="step_3_d">Todas las funciones están desbloqueadas desde el primer segundo. Si alguna app te resulta útil, deja una estrella ★ en GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donation -->
+    <section id="donar">
+      <div class="donate-box">
+        <h2 class="donate-title" data-i18n="donate_title">Apoya el desarrollo independiente ♥</h2>
+        <p class="donate-sub" data-i18n="donate_sub">
+          Todas estas aplicaciones son 100 % gratuitas y de código abierto. Si te ayudan en tu día a día, puedes apoyar futuros proyectos y actualizaciones con una donación voluntaria vía PayPal.
+        </p>
+        <div class="email-pill">
+          <span id="paypal-email">ormayjcapote@gmail.com</span>
+          <button class="copy-btn" type="button" onclick="copyPayPal(this)" data-i18n="btn_copy">Copiar</button>
+        </div>
+        <div>
+          <a class="btn-primary btn-paypal"
+             href="https://www.paypal.com/donate/?business=ormayjcapote%40gmail.com&no_recurring=0&item_name=Apoyo+a+las+apps+gratuitas+de+Ormay+Jimenez&currency_code=USD"
+             target="_blank" rel="noopener" data-i18n="btn_paypal">
+            ♥ Donar con PayPal
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div data-i18n="footer_text">Ormay Jimenez · 8 Aplicaciones Gratuitas y Open Source · Hecho para macOS y escritorio</div>
+      <div class="footer-links">
+        <a href="https://github.com/ormayjcapote" target="_blank" rel="noopener">GitHub (@ormayjcapote)</a>
+        <span>·</span>
+        <a href="#aplicaciones" data-i18n="nav_apps">Aplicaciones</a>
+        <span>·</span>
+        <a href="#donar" data-i18n="nav_donate">♥ Donar</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive App Details & Screenshots Modal -->
+  <div class="modal-backdrop" id="app-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
