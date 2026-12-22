@@ -59,8 +59,8 @@
       category: "network",
       tech: "SwiftUI · AVPlayer",
       platform: {
-        es: "macOS 13+ · Nativa SwiftUI",
-        en: "macOS 13+ · Native SwiftUI"
+        es: "macOS 13+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 13+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
         es: "Explora los rankings oficiales de música de más de 29 países en tiempo real y reproduce canciones en 17 plataformas gratis o de pago.",
@@ -86,7 +86,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/WorldTopMusic/releases/latest/download/WorldTopMusic-1.0.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.3 MB)", en: "Download .dmg (2.3 MB)" },
+      downloadLabel: { es: "Descargar .dmg (2.4 MB)", en: "Download .dmg (2.4 MB)" },
       websiteUrl: null,
       repoUrl: "https://github.com/ormayjcapote/WorldTopMusic"
     },
@@ -97,8 +97,8 @@
       category: "network",
       tech: "Python 3 · Swift macOS",
       platform: {
-        es: "Windows · macOS · Linux (Sin dependencias)",
-        en: "Windows · macOS · Linux (Zero Dependencies)"
+        es: "macOS Universal (Intel + Apple Silicon) · Win · Linux",
+        en: "macOS Universal (Intel + Apple Silicon) · Win · Linux"
       },
       tagline: {
         es: "Escáner de red local (LAN y Wi-Fi) multiplataforma con descubrimiento mDNS, NetBIOS, SSDP, detección de intrusos y Wake-on-LAN.",
@@ -132,7 +132,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/netscan-local/releases/latest/download/NetScan_Local_v2.0.0_macOS.dmg",
-      downloadLabel: { es: "macOS .dmg (1.7 MB)", en: "macOS .dmg (1.7 MB)" },
+      downloadLabel: { es: "macOS Universal .dmg (2.8 MB)", en: "macOS Universal .dmg (2.8 MB)" },
       secondaryDownloadUrl: "https://github.com/ormayjcapote/netscan-local/releases/latest/download/NetScan_Local_Universal.zip",
       secondaryDownloadLabel: { es: "Win/Linux .zip", en: "Win/Linux .zip" },
       websiteUrl: "https://ormayjcapote.github.io/netscan-local/",
@@ -145,8 +145,8 @@
       category: "network",
       tech: "SwiftUI · Native",
       platform: {
-        es: "macOS 13+ · Nativa SwiftUI",
-        en: "macOS 13+ · Native SwiftUI"
+        es: "macOS 13+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 13+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
         es: "Test de velocidad de internet nativo y gratuito para macOS con velocímetro animado, Ping, Jitter, historial local y exportación CSV.",
@@ -176,7 +176,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/SpeedPulse/releases/latest/download/SpeedPulse-1.0.0-macOS.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.4 MB)", en: "Download .dmg (2.4 MB)" },
+      downloadLabel: { es: "Descargar .dmg (2.6 MB)", en: "Download .dmg (2.6 MB)" },
       websiteUrl: "https://ormayjcapote.github.io/SpeedPulse/",
       repoUrl: "https://github.com/ormayjcapote/SpeedPulse"
     },
@@ -187,8 +187,8 @@
       category: "utilities",
       tech: "SwiftUI · macOS Native",
       platform: {
-        es: "macOS 13+ · Nativa SwiftUI",
-        en: "macOS 13+ · Native SwiftUI"
+        es: "macOS 13+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 13+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
         es: "Desinstalador completo para macOS que detecta y limpia cachés, preferencias, LaunchAgents y dependencias sin dejar rastros.",
@@ -214,7 +214,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/CleanUninstall/releases/latest/download/CleanUninstall-1.0.0.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.2 MB)", en: "Download .dmg (2.2 MB)" },
+      downloadLabel: { es: "Descargar .dmg (2.3 MB)", en: "Download .dmg (2.3 MB)" },
       websiteUrl: "https://ormayjcapote.github.io/CleanUninstall/",
       repoUrl: "https://github.com/ormayjcapote/CleanUninstall"
     },
@@ -225,12 +225,12 @@
       category: "utilities",
       tech: "Python 3 · Native WebView",
       platform: {
-        es: "macOS Intel (x86_64) · 100 % Local",
-        en: "macOS Intel (x86_64) · 100% Local"
+        es: "macOS 12+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 12+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
-        es: "Diagnostica, optimiza, limpia y extiende la vida útil de Macs Intel discontinuadas con asistente OpenCore Legacy Patcher (OCLP).",
-        en: "Diagnose, optimize, clean, and extend the life of discontinued Intel Macs with an integrated OpenCore Legacy Patcher (OCLP) assistant."
+        es: "Diagnostica, optimiza, limpia y extiende la vida útil de Macs Intel y Apple Silicon, con asistente OpenCore Legacy Patcher (OCLP).",
+        en: "Diagnose, optimize, clean, and maintain Intel & Apple Silicon Macs with an integrated OpenCore Legacy Patcher (OCLP) assistant."
       },
       highlights: {
         es: [
@@ -246,8 +246,8 @@
       },
       icon: "https://raw.githubusercontent.com/ormayjcapote/intel-mac-revive/main/assets/icon.png",
       screenshots: [],
-      downloadUrl: "https://github.com/ormayjcapote/intel-mac-revive/releases/latest/download/IntelMac-Revive-1.0.0-Intel.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.8 MB)", en: "Download .dmg (2.8 MB)" },
+      downloadUrl: "https://github.com/ormayjcapote/intel-mac-revive/releases/latest/download/IntelMac-Revive-1.0.0-Universal.dmg",
+      downloadLabel: { es: "Descargar .dmg (2.6 MB)", en: "Download .dmg (2.6 MB)" },
       websiteUrl: null,
       repoUrl: "https://github.com/ormayjcapote/intel-mac-revive"
     },
@@ -258,8 +258,8 @@
       category: "games",
       tech: "Swift · AppKit (60 FPS)",
       platform: {
-        es: "macOS · Nativa Swift + AppKit",
-        en: "macOS · Native Swift + AppKit"
+        es: "macOS 12+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 12+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
         es: "Juego arcade nativo tipo Pac-Man con 10 laberintos únicos, 4 fantasmas con IA clásica a 60 FPS y soporte bilingüe.",
@@ -293,7 +293,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/pacman-macos/releases/latest/download/PacMan-10Niveles.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.5 MB)", en: "Download .dmg (2.5 MB)" },
+      downloadLabel: { es: "Descargar .dmg (2.3 MB)", en: "Download .dmg (2.3 MB)" },
       websiteUrl: "https://ormayjcapote.github.io/pacman-macos/",
       repoUrl: "https://github.com/ormayjcapote/pacman-macos"
     },
@@ -304,8 +304,8 @@
       category: "games",
       tech: "Swift · SpriteKit",
       platform: {
-        es: "macOS 12+ · Nativa Swift + SpriteKit",
-        en: "macOS 12+ · Native Swift + SpriteKit"
+        es: "macOS 12+ · Universal (Intel + Apple Silicon)",
+        en: "macOS 12+ · Universal (Intel + Apple Silicon)"
       },
       tagline: {
         es: "Plataformas retro nativo de 5 mundos con pixel-art procedural, audio 8-bit sintetizado y opciones completas de accesibilidad.",
@@ -339,7 +339,7 @@
         }
       ],
       downloadUrl: "https://github.com/ormayjcapote/SuperMarioMac/releases/latest/download/SuperMarioMac-1.0.dmg",
-      downloadLabel: { es: "Descargar .dmg (2.3 MB)", en: "Download .dmg (2.3 MB)" },
+      downloadLabel: { es: "Descargar .dmg (2.0 MB)", en: "Download .dmg (2.0 MB)" },
       websiteUrl: "https://ormayjcapote.github.io/SuperMarioMac/",
       repoUrl: "https://github.com/ormayjcapote/SuperMarioMac"
     }
@@ -352,13 +352,13 @@
       nav_matrix: "Comparativa",
       nav_install: "Instalación",
       nav_donate: "♥ Donar",
-      hero_badge: "✨ 8 Apps · 100 % Gratuitas · Open Source (MIT) · ES / EN · Claro / Oscuro",
+      hero_badge: "✨ 8 Apps · Universal (Intel + Apple Silicon) · 100 % Gratuitas · ES / EN · Claro / Oscuro",
       hero_title: "Todas mis aplicaciones nativas para macOS en un solo lugar.",
       hero_sub: "Utilidades rápidas del sistema, herramientas de red, rankings musicales en tiempo real y juegos retro nativos. Sin suscripciones, sin anuncios y con código abierto.",
       btn_explore: "⬇ Explorar y descargar apps",
       btn_github: "Ver perfil en GitHub",
       btn_donate: "♥ Apoyar con PayPal",
-      hero_meta: "Swift / SwiftUI & Python · Sin dependencias pesadas · Privacidad 100 % local · Español e Inglés",
+      hero_meta: "Binarios Universales (x86_64 Intel + arm64 Apple Silicon) · Swift / SwiftUI & Python · Privacidad 100 % local",
       stat_apps: "Apps publicadas",
       stat_free: "Gratis y Open Source",
       stat_bilingual: "Interfaz bilingüe",
@@ -418,13 +418,13 @@
       nav_matrix: "Overview",
       nav_install: "Install",
       nav_donate: "♥ Donate",
-      hero_badge: "✨ 8 Apps · 100% Free · Open Source (MIT) · EN / ES · Light / Dark",
+      hero_badge: "✨ 8 Apps · Universal (Intel + Apple Silicon) · 100% Free · EN / ES · Light / Dark",
       hero_title: "All my native macOS apps, unified in one place.",
       hero_sub: "Lightweight system utilities, network tools, real-time global music charts, and native retro games. Zero subscriptions, zero ads, and open source.",
       btn_explore: "⬇ Explore & Download Apps",
       btn_github: "View GitHub Profile",
       btn_donate: "♥ Support via PayPal",
-      hero_meta: "Swift / SwiftUI & Python · Zero bloated dependencies · 100% local privacy · English & Spanish",
+      hero_meta: "Universal Binaries (x86_64 Intel + arm64 Apple Silicon) · Swift / SwiftUI & Python · 100% local privacy",
       stat_apps: "Published Apps",
       stat_free: "Free & Open Source",
       stat_bilingual: "Bilingual UI",
@@ -524,7 +524,7 @@
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">' +
           '<div>' +
             '<div style="font-weight:800;font-size:1.02rem;">IntelMac Revive · Health &amp; OCLP</div>' +
-            '<div style="font-size:0.78rem;color:#9aa7bd;">MacBook Pro Intel x86_64 · 100% Local</div>' +
+            '<div style="font-size:0.78rem;color:#9aa7bd;">Universal (Intel + Apple Silicon) · 100% Local</div>' +
           '</div>' +
           '<span class="tag">OCLP Ready</span>' +
         '</div>' +
